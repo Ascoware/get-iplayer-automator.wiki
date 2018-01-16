@@ -1,2 +1,2 @@
-([About Get iPlayer Automator])
-([Reporting Issues])
+(About Get iPlayer Automator)
+(Reporting Issues)
