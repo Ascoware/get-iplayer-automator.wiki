@@ -1,1 +1,2 @@
-Welcome to the get-iplayer-automator wiki!
+[About Get iPlayer Automator]
+[Reporting Issues]
