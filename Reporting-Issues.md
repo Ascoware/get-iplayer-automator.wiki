@@ -2,4 +2,10 @@
 
 First, go to https://github.com/Ascoware/get-iplayer-automator/issues and look at the current bugs. See if your issue already exists. If it does, watch the issue or add a comment.
 
-**NOTE: If Get iPlayer Automator reports that you are not allowed to download a show DO NOT FILE A BUG! It will be closed without comment. Even if you have a VPS, VPN, HTTP proxy or DNS proxy, you may still be blocked by the BBC or ITV. There's nothing that GiA or get_iplayer can do to work around this problem.**
+If not, please make sure you provide the following information:
+
+- Version of Get iPlayer Automator you are using
+- Version of macOS you are using
+- Version of Python you are using. If you don't know what it is, open up Terminal.app and enter '/usr/bin/python --version' at the command prompt. The version string will print out. 
+
+(Python is only relevant if you have issues with ITV downloads. get_iplayer uses its own copy of perl and related libraries.)
